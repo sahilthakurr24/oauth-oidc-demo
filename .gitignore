@@ -1,5 +1,25 @@
-.env
+# dependencies
 node_modules/
-*.log
-.DS_Store
+
+# build output
 dist/
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# TypeScript cache
+*.tsbuildinfo
